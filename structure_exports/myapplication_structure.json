@@ -1,0 +1,463 @@
+{
+  "project_info": {
+    "name": "myapplication",
+    "path": "C:\\Users\\hp\\AndroidStudioProjects\\MyApplication\\app\\src\\main\\java\\com\\example\\myapplication",
+    "generated_at": "2025-11-10T17:37:58.8412556",
+    "total_files": 22,
+    "total_size": 14482
+  },
+  "structure": {
+    "data": {
+      "mapper": {
+        "LocationDtoMapper.kt": {
+          "type": "file",
+          "info": {
+            "size": 521,
+            "last_modified": "2025-11-10T17:37:58.7102273",
+            "mime_type": "text/plain",
+            "extension": ".kt"
+          }
+        }
+      },
+      "remote": {
+        "ApiService.kt": {
+          "type": "file",
+          "info": {
+            "size": 243,
+            "last_modified": "2025-11-10T17:37:58.7443926",
+            "mime_type": "text/plain",
+            "extension": ".kt"
+          }
+        },
+        "model": {
+          "LocationResponse.kt": {
+            "type": "file",
+            "info": {
+              "size": 356,
+              "last_modified": "2025-11-10T17:37:58.7494092",
+              "mime_type": "text/plain",
+              "extension": ".kt"
+            }
+          }
+        }
+      },
+      "repository": {
+        "LocationRepositoryImpl.kt": {
+          "type": "file",
+          "info": {
+            "size": 1743,
+            "last_modified": "2025-11-10T17:37:58.7560032",
+            "mime_type": "text/plain",
+            "extension": ".kt"
+          }
+        }
+      },
+      "source": {
+        "local": {
+          "LocationLocalDataSource.kt": {
+            "type": "file",
+            "info": {
+              "size": 278,
+              "last_modified": "2025-11-10T17:37:58.7625169",
+              "mime_type": "text/plain",
+              "extension": ".kt"
+            }
+          },
+          "LocationLocalDataSourceImpl.kt": {
+            "type": "file",
+            "info": {
+              "size": 563,
+              "last_modified": "2025-11-10T17:37:58.7665174",
+              "mime_type": "text/plain",
+              "extension": ".kt"
+            }
+          }
+        },
+        "remote": {
+          "LocationRemoteDataSource.kt": {
+            "type": "file",
+            "info": {
+              "size": 221,
+              "last_modified": "2025-11-10T17:37:58.771541",
+              "mime_type": "text/plain",
+              "extension": ".kt"
+            }
+          },
+          "LocationRemoteDataSourceImpl.kt": {
+            "type": "file",
+            "info": {
+              "size": 458,
+              "last_modified": "2025-11-10T17:37:58.7755433",
+              "mime_type": "text/plain",
+              "extension": ".kt"
+            }
+          }
+        }
+      }
+    },
+    "di": {
+      "DataSourceModule.kt": {
+        "type": "file",
+        "info": {
+          "size": 907,
+          "last_modified": "2025-11-10T17:37:58.7850704",
+          "mime_type": "text/plain",
+          "extension": ".kt"
+        }
+      },
+      "IoDispatcher.kt": {
+        "type": "file",
+        "info": {
+          "size": 158,
+          "last_modified": "2025-11-10T17:37:58.7895784",
+          "mime_type": "text/plain",
+          "extension": ".kt"
+        }
+      },
+      "NetworkModule.kt": {
+        "type": "file",
+        "info": {
+          "size": 1300,
+          "last_modified": "2025-11-10T17:37:58.7935877",
+          "mime_type": "text/plain",
+          "extension": ".kt"
+        }
+      },
+      "RepositoryModule.kt": {
+        "type": "file",
+        "info": {
+          "size": 583,
+          "last_modified": "2025-11-10T17:37:58.7975879",
+          "mime_type": "text/plain",
+          "extension": ".kt"
+        }
+      }
+    },
+    "domain": {
+      "model": {
+        "Location.kt": {
+          "type": "file",
+          "info": {
+            "size": 125,
+            "last_modified": "2025-11-10T17:37:58.8026172",
+            "mime_type": "text/plain",
+            "extension": ".kt"
+          }
+        },
+        "Result.kt": {
+          "type": "file",
+          "info": {
+            "size": 247,
+            "last_modified": "2025-11-10T17:37:58.805627",
+            "mime_type": "text/plain",
+            "extension": ".kt"
+          }
+        }
+      },
+      "repository": {
+        "LocationRepository.kt": {
+          "type": "file",
+          "info": {
+            "size": 191,
+            "last_modified": "2025-11-10T17:37:58.8101347",
+            "mime_type": "text/plain",
+            "extension": ".kt"
+          }
+        }
+      },
+      "usecase": {
+        "GetCityUseCase.kt": {
+          "type": "file",
+          "info": {
+            "size": 405,
+            "last_modified": "2025-11-10T17:37:58.8146499",
+            "mime_type": "text/plain",
+            "extension": ".kt"
+          }
+        }
+      }
+    },
+    "MainActivity.kt": {
+      "type": "file",
+      "info": {
+        "size": 1446,
+        "last_modified": "2025-11-10T17:37:58.8206687",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    "MyApplication.kt": {
+      "type": "file",
+      "info": {
+        "size": 170,
+        "last_modified": "2025-11-10T17:37:58.8246674",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    "presentation": {
+      "MainViewModel.kt": {
+        "type": "file",
+        "info": {
+          "size": 1578,
+          "last_modified": "2025-11-10T17:37:58.8266697",
+          "mime_type": "text/plain",
+          "extension": ".kt"
+        }
+      }
+    },
+    "ui": {
+      "theme": {
+        "Color.kt": {
+          "type": "file",
+          "info": {
+            "size": 289,
+            "last_modified": "2025-11-10T17:37:58.8311826",
+            "mime_type": "text/plain",
+            "extension": ".kt"
+          }
+        },
+        "Theme.kt": {
+          "type": "file",
+          "info": {
+            "size": 1706,
+            "last_modified": "2025-11-10T17:37:58.8329503",
+            "mime_type": "text/plain",
+            "extension": ".kt"
+          }
+        },
+        "Type.kt": {
+          "type": "file",
+          "info": {
+            "size": 994,
+            "last_modified": "2025-11-10T17:37:58.835461",
+            "mime_type": "text/plain",
+            "extension": ".kt"
+          }
+        }
+      }
+    }
+  },
+  "files": [
+    {
+      "path": "data\\mapper\\LocationDtoMapper.kt",
+      "content": "package com.example.myapplication.data.mapper\r\n\r\nimport com.example.myapplication.data.remote.model.LocationResponse\r\nimport com.example.myapplication.domain.model.Location\r\n\r\nobject LocationDtoMapper {\r\n\r\n    fun mapToDomain(response: LocationResponse): Location? {\r\n        return if (response.city != null && response.country != null) {\r\n            Location(\r\n                city = response.city,\r\n                country = response.country\r\n            )\r\n        } else {\r\n            null\r\n        }\r\n    }\r\n}\r\n\r\n",
+      "info": {
+        "size": 521,
+        "last_modified": "2025-11-10T17:37:58.7102273",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "data\\remote\\ApiService.kt",
+      "content": "package com.example.myapplication.data.remote\r\n\r\nimport com.example.myapplication.data.remote.model.LocationResponse\r\nimport retrofit2.http.GET\r\n\r\ninterface ApiService {\r\n    @GET(\"json\")\r\n    suspend fun getLocation(): LocationResponse\r\n}\r\n\r\n",
+      "info": {
+        "size": 243,
+        "last_modified": "2025-11-10T17:37:58.7443926",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "data\\remote\\model\\LocationResponse.kt",
+      "content": "package com.example.myapplication.data.remote.model\r\n\r\nimport com.squareup.moshi.Json\r\nimport com.squareup.moshi.JsonClass\r\n\r\n@JsonClass(generateAdapter = true)\r\ndata class LocationResponse(\r\n    @Json(name = \"city\")\r\n    val city: String?,\r\n    @Json(name = \"country\")\r\n    val country: String?,\r\n    @Json(name = \"status\")\r\n    val status: String?\r\n)\r\n\r\n",
+      "info": {
+        "size": 356,
+        "last_modified": "2025-11-10T17:37:58.7494092",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "data\\repository\\LocationRepositoryImpl.kt",
+      "content": "package com.example.myapplication.data.repository\r\n\r\nimport com.example.myapplication.data.mapper.LocationDtoMapper\r\nimport com.example.myapplication.data.source.local.LocationLocalDataSource\r\nimport com.example.myapplication.data.source.remote.LocationRemoteDataSource\r\nimport com.example.myapplication.di.IoDispatcher\r\nimport com.example.myapplication.domain.model.Result\r\nimport com.example.myapplication.domain.repository.LocationRepository\r\nimport kotlinx.coroutines.CoroutineDispatcher\r\nimport kotlinx.coroutines.withContext\r\nimport javax.inject.Inject\r\n\r\nclass LocationRepositoryImpl @Inject constructor(\r\n    private val remoteDataSource: LocationRemoteDataSource,\r\n    private val localDataSource: LocationLocalDataSource,\r\n    @IoDispatcher private val ioDispatcher: CoroutineDispatcher\r\n) : LocationRepository {\r\n\r\n    override suspend fun getCity(): Result<String> = withContext(ioDispatcher) {\r\n        return@withContext try {\r\n            // Cache-first logic: check local cache first\r\n            val cachedLocation = localDataSource.getCachedLocation()\r\n            if (cachedLocation != null) {\r\n                return@withContext Result.Success(cachedLocation.city)\r\n            }\r\n\r\n            // If no cache, fetch from remote\r\n            val response = remoteDataSource.fetchLocation()\r\n            val location = LocationDtoMapper.mapToDomain(response)\r\n\r\n            if (location != null) {\r\n                // Save to local cache\r\n                localDataSource.saveLocation(location)\r\n                Result.Success(location.city)\r\n            } else {\r\n                Result.Error(Exception(\"City not found\"))\r\n            }\r\n        } catch (e: Exception) {\r\n            Result.Error(e)\r\n        }\r\n    }\r\n}\r\n\r\n",
+      "info": {
+        "size": 1743,
+        "last_modified": "2025-11-10T17:37:58.7560032",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "data\\source\\local\\LocationLocalDataSource.kt",
+      "content": "package com.example.myapplication.data.source.local\r\n\r\nimport com.example.myapplication.domain.model.Location\r\n\r\ninterface LocationLocalDataSource {\r\n    suspend fun saveLocation(location: Location)\r\n    suspend fun getCachedLocation(): Location?\r\n    suspend fun clear()\r\n}\r\n\r\n",
+      "info": {
+        "size": 278,
+        "last_modified": "2025-11-10T17:37:58.7625169",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "data\\source\\local\\LocationLocalDataSourceImpl.kt",
+      "content": "package com.example.myapplication.data.source.local\r\n\r\nimport com.example.myapplication.domain.model.Location\r\nimport javax.inject.Inject\r\n\r\nclass LocationLocalDataSourceImpl @Inject constructor() : LocationLocalDataSource {\r\n\r\n    private var cachedLocation: Location? = null\r\n\r\n    override suspend fun saveLocation(location: Location) {\r\n        cachedLocation = location\r\n    }\r\n\r\n    override suspend fun getCachedLocation(): Location? {\r\n        return cachedLocation\r\n    }\r\n\r\n    override suspend fun clear() {\r\n        cachedLocation = null\r\n    }\r\n}\r\n\r\n",
+      "info": {
+        "size": 563,
+        "last_modified": "2025-11-10T17:37:58.7665174",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "data\\source\\remote\\LocationRemoteDataSource.kt",
+      "content": "package com.example.myapplication.data.source.remote\r\n\r\nimport com.example.myapplication.data.remote.model.LocationResponse\r\n\r\ninterface LocationRemoteDataSource {\r\n    suspend fun fetchLocation(): LocationResponse\r\n}\r\n\r\n",
+      "info": {
+        "size": 221,
+        "last_modified": "2025-11-10T17:37:58.771541",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "data\\source\\remote\\LocationRemoteDataSourceImpl.kt",
+      "content": "package com.example.myapplication.data.source.remote\r\n\r\nimport com.example.myapplication.data.remote.ApiService\r\nimport com.example.myapplication.data.remote.model.LocationResponse\r\nimport javax.inject.Inject\r\n\r\nclass LocationRemoteDataSourceImpl @Inject constructor(\r\n    private val apiService: ApiService\r\n) : LocationRemoteDataSource {\r\n\r\n    override suspend fun fetchLocation(): LocationResponse {\r\n        return apiService.getLocation()\r\n    }\r\n}\r\n\r\n",
+      "info": {
+        "size": 458,
+        "last_modified": "2025-11-10T17:37:58.7755433",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "di\\DataSourceModule.kt",
+      "content": "package com.example.myapplication.di\r\n\r\nimport com.example.myapplication.data.source.local.LocationLocalDataSource\r\nimport com.example.myapplication.data.source.local.LocationLocalDataSourceImpl\r\nimport com.example.myapplication.data.source.remote.LocationRemoteDataSource\r\nimport com.example.myapplication.data.source.remote.LocationRemoteDataSourceImpl\r\nimport dagger.Binds\r\nimport dagger.Module\r\nimport dagger.hilt.InstallIn\r\nimport dagger.hilt.components.SingletonComponent\r\nimport javax.inject.Singleton\r\n\r\n@Module\r\n@InstallIn(SingletonComponent::class)\r\nabstract class DataSourceModule {\r\n\r\n    @Binds\r\n    @Singleton\r\n    abstract fun bindLocationRemoteDataSource(\r\n        impl: LocationRemoteDataSourceImpl\r\n    ): LocationRemoteDataSource\r\n\r\n    @Binds\r\n    @Singleton\r\n    abstract fun bindLocationLocalDataSource(\r\n        impl: LocationLocalDataSourceImpl\r\n    ): LocationLocalDataSource\r\n}\r\n\r\n",
+      "info": {
+        "size": 907,
+        "last_modified": "2025-11-10T17:37:58.7850704",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "di\\IoDispatcher.kt",
+      "content": "package com.example.myapplication.di\r\n\r\nimport javax.inject.Qualifier\r\n\r\n@Qualifier\r\n@Retention(AnnotationRetention.BINARY)\r\nannotation class IoDispatcher\r\n\r\n",
+      "info": {
+        "size": 158,
+        "last_modified": "2025-11-10T17:37:58.7895784",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "di\\NetworkModule.kt",
+      "content": "package com.example.myapplication.di\r\n\r\nimport com.example.myapplication.data.remote.ApiService\r\nimport com.squareup.moshi.Moshi\r\nimport com.squareup.moshi.kotlin.reflect.KotlinJsonAdapterFactory\r\nimport dagger.Module\r\nimport dagger.Provides\r\nimport dagger.hilt.InstallIn\r\nimport dagger.hilt.components.SingletonComponent\r\nimport kotlinx.coroutines.CoroutineDispatcher\r\nimport kotlinx.coroutines.Dispatchers\r\nimport retrofit2.Retrofit\r\nimport retrofit2.converter.moshi.MoshiConverterFactory\r\nimport javax.inject.Singleton\r\n\r\n@Module\r\n@InstallIn(SingletonComponent::class)\r\nobject NetworkModule {\r\n\r\n    @Provides\r\n    @Singleton\r\n    fun provideMoshi(): Moshi {\r\n        return Moshi.Builder()\r\n            .add(KotlinJsonAdapterFactory())\r\n            .build()\r\n    }\r\n\r\n    @Provides\r\n    @Singleton\r\n    fun provideRetrofit(moshi: Moshi): Retrofit {\r\n        return Retrofit.Builder()\r\n            .baseUrl(\"http://ip-api.com/\")\r\n            .addConverterFactory(MoshiConverterFactory.create(moshi))\r\n            .build()\r\n    }\r\n\r\n    @Provides\r\n    @Singleton\r\n    fun provideApiService(retrofit: Retrofit): ApiService {\r\n        return retrofit.create(ApiService::class.java)\r\n    }\r\n\r\n    @Provides\r\n    @IoDispatcher\r\n    fun provideIoDispatcher(): CoroutineDispatcher = Dispatchers.IO\r\n}\r\n\r\n",
+      "info": {
+        "size": 1300,
+        "last_modified": "2025-11-10T17:37:58.7935877",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "di\\RepositoryModule.kt",
+      "content": "package com.example.myapplication.di\r\n\r\nimport com.example.myapplication.data.repository.LocationRepositoryImpl\r\nimport com.example.myapplication.domain.repository.LocationRepository\r\nimport dagger.Binds\r\nimport dagger.Module\r\nimport dagger.hilt.InstallIn\r\nimport dagger.hilt.components.SingletonComponent\r\nimport javax.inject.Singleton\r\n\r\n@Module\r\n@InstallIn(SingletonComponent::class)\r\nabstract class RepositoryModule {\r\n\r\n    @Binds\r\n    @Singleton\r\n    abstract fun bindLocationRepository(\r\n        locationRepositoryImpl: LocationRepositoryImpl\r\n    ): LocationRepository\r\n}\r\n\r\n",
+      "info": {
+        "size": 583,
+        "last_modified": "2025-11-10T17:37:58.7975879",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "domain\\model\\Location.kt",
+      "content": "package com.example.myapplication.domain.model\r\n\r\ndata class Location(\r\n    val city: String,\r\n    val country: String\r\n)\r\n\r\n",
+      "info": {
+        "size": 125,
+        "last_modified": "2025-11-10T17:37:58.8026172",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "domain\\model\\Result.kt",
+      "content": "package com.example.myapplication.domain.model\r\n\r\nsealed class Result<out T> {\r\n    data class Success<T>(val data: T) : Result<T>()\r\n    data class Error(val exception: Throwable) : Result<Nothing>()\r\n    object Loading : Result<Nothing>()\r\n}\r\n\r\n",
+      "info": {
+        "size": 247,
+        "last_modified": "2025-11-10T17:37:58.805627",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "domain\\repository\\LocationRepository.kt",
+      "content": "package com.example.myapplication.domain.repository\r\n\r\nimport com.example.myapplication.domain.model.Result\r\n\r\ninterface LocationRepository {\r\n    suspend fun getCity(): Result<String>\r\n}\r\n\r\n",
+      "info": {
+        "size": 191,
+        "last_modified": "2025-11-10T17:37:58.8101347",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "domain\\usecase\\GetCityUseCase.kt",
+      "content": "package com.example.myapplication.domain.usecase\r\n\r\nimport com.example.myapplication.domain.model.Result\r\nimport com.example.myapplication.domain.repository.LocationRepository\r\nimport javax.inject.Inject\r\n\r\nclass GetCityUseCase @Inject constructor(\r\n    private val repository: LocationRepository\r\n) {\r\n    suspend operator fun invoke(): Result<String> {\r\n        return repository.getCity()\r\n    }\r\n}\r\n\r\n",
+      "info": {
+        "size": 405,
+        "last_modified": "2025-11-10T17:37:58.8146499",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "MainActivity.kt",
+      "content": "package com.example.myapplication\n\nimport android.os.Bundle\nimport android.view.View\nimport androidx.activity.viewModels\nimport androidx.appcompat.app.AppCompatActivity\nimport com.example.myapplication.databinding.ActivityMainBinding\nimport com.example.myapplication.presentation.MainViewModel\nimport dagger.hilt.android.AndroidEntryPoint\n\n@AndroidEntryPoint\nclass MainActivity : AppCompatActivity() {\n\n    private lateinit var binding: ActivityMainBinding\n    private val viewModel: MainViewModel by viewModels()\n\n    override fun onCreate(savedInstanceState: Bundle?) {\n        super.onCreate(savedInstanceState)\n        binding = ActivityMainBinding.inflate(layoutInflater)\n        setContentView(binding.root)\n\n        observeViewModel()\n    }\n\n    private fun observeViewModel() {\n        viewModel.city.observe(this) { city ->\n            binding.cityTextView.text = city\n        }\n\n        viewModel.isLoading.observe(this) { isLoading ->\n            binding.progressBar.visibility = if (isLoading) View.VISIBLE else View.GONE\n            binding.cityTextView.visibility = if (isLoading) View.GONE else View.VISIBLE\n        }\n\n        viewModel.error.observe(this) { error ->\n            if (error != null) {\n                binding.errorTextView.text = error\n                binding.errorTextView.visibility = View.VISIBLE\n            } else {\n                binding.errorTextView.visibility = View.GONE\n            }\n        }\n    }\n}\n\n",
+      "info": {
+        "size": 1446,
+        "last_modified": "2025-11-10T17:37:58.8206687",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "MyApplication.kt",
+      "content": "package com.example.myapplication\r\n\r\nimport android.app.Application\r\nimport dagger.hilt.android.HiltAndroidApp\r\n\r\n@HiltAndroidApp\r\nclass MyApplication : Application()\r\n\r\n",
+      "info": {
+        "size": 170,
+        "last_modified": "2025-11-10T17:37:58.8246674",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "presentation\\MainViewModel.kt",
+      "content": "package com.example.myapplication.presentation\r\n\r\nimport androidx.lifecycle.LiveData\r\nimport androidx.lifecycle.MutableLiveData\r\nimport androidx.lifecycle.ViewModel\r\nimport androidx.lifecycle.viewModelScope\r\nimport com.example.myapplication.domain.model.Result\r\nimport com.example.myapplication.domain.usecase.GetCityUseCase\r\nimport dagger.hilt.android.lifecycle.HiltViewModel\r\nimport kotlinx.coroutines.launch\r\nimport javax.inject.Inject\r\n\r\n@HiltViewModel\r\nclass MainViewModel @Inject constructor(\r\n    private val getCityUseCase: GetCityUseCase\r\n) : ViewModel() {\r\n\r\n    private val _city = MutableLiveData<String>()\r\n    val city: LiveData<String> = _city\r\n\r\n    private val _isLoading = MutableLiveData<Boolean>()\r\n    val isLoading: LiveData<Boolean> = _isLoading\r\n\r\n    private val _error = MutableLiveData<String?>()\r\n    val error: LiveData<String?> = _error\r\n\r\n    init {\r\n        fetchCity()\r\n    }\r\n\r\n    fun fetchCity() {\r\n        viewModelScope.launch {\r\n            _isLoading.value = true\r\n            _error.value = null\r\n\r\n            when (val result = getCityUseCase()) {\r\n                is Result.Success -> {\r\n                    _city.value = result.data\r\n                    _isLoading.value = false\r\n                }\r\n                is Result.Error -> {\r\n                    _error.value = result.exception.message ?: \"Unknown error occurred\"\r\n                    _isLoading.value = false\r\n                }\r\n                is Result.Loading -> {\r\n                    _isLoading.value = true\r\n                }\r\n            }\r\n        }\r\n    }\r\n}\r\n\r\n",
+      "info": {
+        "size": 1578,
+        "last_modified": "2025-11-10T17:37:58.8266697",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "ui\\theme\\Color.kt",
+      "content": "package com.example.myapplication.ui.theme\n\nimport androidx.compose.ui.graphics.Color\n\nval Purple80 = Color(0xFFD0BCFF)\nval PurpleGrey80 = Color(0xFFCCC2DC)\nval Pink80 = Color(0xFFEFB8C8)\n\nval Purple40 = Color(0xFF6650a4)\nval PurpleGrey40 = Color(0xFF625b71)\nval Pink40 = Color(0xFF7D5260)",
+      "info": {
+        "size": 289,
+        "last_modified": "2025-11-10T17:37:58.8311826",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "ui\\theme\\Theme.kt",
+      "content": "package com.example.myapplication.ui.theme\n\nimport android.app.Activity\nimport android.os.Build\nimport androidx.compose.foundation.isSystemInDarkTheme\nimport androidx.compose.material3.MaterialTheme\nimport androidx.compose.material3.darkColorScheme\nimport androidx.compose.material3.dynamicDarkColorScheme\nimport androidx.compose.material3.dynamicLightColorScheme\nimport androidx.compose.material3.lightColorScheme\nimport androidx.compose.runtime.Composable\nimport androidx.compose.ui.platform.LocalContext\n\nprivate val DarkColorScheme = darkColorScheme(\n    primary = Purple80,\n    secondary = PurpleGrey80,\n    tertiary = Pink80\n)\n\nprivate val LightColorScheme = lightColorScheme(\n    primary = Purple40,\n    secondary = PurpleGrey40,\n    tertiary = Pink40\n\n    /* Other default colors to override\n    background = Color(0xFFFFFBFE),\n    surface = Color(0xFFFFFBFE),\n    onPrimary = Color.White,\n    onSecondary = Color.White,\n    onTertiary = Color.White,\n    onBackground = Color(0xFF1C1B1F),\n    onSurface = Color(0xFF1C1B1F),\n    */\n)\n\n@Composable\nfun MyApplicationTheme(\n    darkTheme: Boolean = isSystemInDarkTheme(),\n    // Dynamic color is available on Android 12+\n    dynamicColor: Boolean = true,\n    content: @Composable () -> Unit\n) {\n    val colorScheme = when {\n        dynamicColor && Build.VERSION.SDK_INT >= Build.VERSION_CODES.S -> {\n            val context = LocalContext.current\n            if (darkTheme) dynamicDarkColorScheme(context) else dynamicLightColorScheme(context)\n        }\n\n        darkTheme -> DarkColorScheme\n        else -> LightColorScheme\n    }\n\n    MaterialTheme(\n        colorScheme = colorScheme,\n        typography = Typography,\n        content = content\n    )\n}",
+      "info": {
+        "size": 1706,
+        "last_modified": "2025-11-10T17:37:58.8329503",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    },
+    {
+      "path": "ui\\theme\\Type.kt",
+      "content": "package com.example.myapplication.ui.theme\n\nimport androidx.compose.material3.Typography\nimport androidx.compose.ui.text.TextStyle\nimport androidx.compose.ui.text.font.FontFamily\nimport androidx.compose.ui.text.font.FontWeight\nimport androidx.compose.ui.unit.sp\n\n// Set of Material typography styles to start with\nval Typography = Typography(\n    bodyLarge = TextStyle(\n        fontFamily = FontFamily.Default,\n        fontWeight = FontWeight.Normal,\n        fontSize = 16.sp,\n        lineHeight = 24.sp,\n        letterSpacing = 0.5.sp\n    )\n    /* Other default text styles to override\n    titleLarge = TextStyle(\n        fontFamily = FontFamily.Default,\n        fontWeight = FontWeight.Normal,\n        fontSize = 22.sp,\n        lineHeight = 28.sp,\n        letterSpacing = 0.sp\n    ),\n    labelSmall = TextStyle(\n        fontFamily = FontFamily.Default,\n        fontWeight = FontWeight.Medium,\n        fontSize = 11.sp,\n        lineHeight = 16.sp,\n        letterSpacing = 0.5.sp\n    )\n    */\n)",
+      "info": {
+        "size": 994,
+        "last_modified": "2025-11-10T17:37:58.835461",
+        "mime_type": "text/plain",
+        "extension": ".kt"
+      }
+    }
+  ]
+}
