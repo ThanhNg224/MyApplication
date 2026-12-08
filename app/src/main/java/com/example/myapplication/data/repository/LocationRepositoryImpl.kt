@@ -6,6 +6,7 @@ import com.example.myapplication.data.source.remote.LocationRemoteDataSource
 import com.example.myapplication.di.IoDispatcher
 import com.example.myapplication.domain.model.Result
 import com.example.myapplication.domain.repository.LocationRepository
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.CoroutineDispatcher
 import kotlinx.coroutines.withContext
 import javax.inject.Inject
@@ -35,6 +36,8 @@ class LocationRepositoryImpl @Inject constructor(
             } else {
                 Result.Error(Exception("City not found"))
             }
+        } catch (e: CancellationException) {
+            throw e
         } catch (e: Exception) {
             Result.Error(e)
         }
